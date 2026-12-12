@@ -1,0 +1,26 @@
+{
+  "title": "Hey, I'm Enzo",
+  "bio": [
+    "Retired script kiddie.",
+    "Now writing actual code and breaking things on purpose.",
+    "Researching about cybersec and open-source."
+  ],
+  "name": "Enzo",
+  "role": "Frontend or full-stack engineer",
+  "host": "Indra",
+  "location": "Madrid, Spain",
+  "website": "https://enzoespino.github.io",
+  "linkedin": "https://www.linkedin.com/in/enzoespino",
+  "projects": ["enzoespino.github.io", "project-zere", "simonsays-forth", "tfc-campuslago"],
+  "avatar": "",
+  "invert_avatar": false,
+  "badges": [
+    ["JavaScript", "323330", "javascript"], ["Lua", "2C2D72", "lua"], ["Python", "3670A0", "python"],
+    ["Bash Script", "121011", "gnubash"], ["AWS", "FF9900", ""], ["TailwindCSS", "38B2AC", "tailwindcss"],
+    ["Nginx", "009639", "nginx"], ["Postgres", "316192", "postgresql"], ["Docker", "0DB7ED", "docker"],
+    ["Home Assistant", "41BDF5", "homeassistant"], ["Raspberry Pi", "C51A4A", "raspberrypi"],
+    ["Tor", "7D4698", "torproject"], ["HTML5", "E34F26", "html5"], ["Angular", "DD0031", "angular"],
+    ["Express.js", "404D59", "express"], ["JWT", "000000", "jsonwebtokens"], ["Laravel", "FF2D20", "laravel"],
+    ["Node.js", "6DA55F", "nodedotjs"], ["React", "20232A", "react"]
+  ]
+}

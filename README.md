@@ -8,7 +8,7 @@
 
 <img src="assets/languages.svg" width="100%" alt="languages">
 
-<code>~/links</code> <a href="https://github.com/enzoespino">GitHub</a> · <a href="https://enzoespino.github.io">Website</a> · <a href="https://www.linkedin.com/in/enzoespino">LinkedIn</a>
+<a href="https://github.com/enzoespino">GitHub</a> · <a href="https://enzoespino.github.io">Website</a> · <a href="https://www.linkedin.com/in/enzoespino">LinkedIn</a>
 
 <p>
 <img src="https://img.shields.io/badge/JavaScript-323330?style=for-the-badge&amp;logo=javascript&amp;logoColor=white" alt="JavaScript">
